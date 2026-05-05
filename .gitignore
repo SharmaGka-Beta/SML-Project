@@ -1,0 +1,4 @@
+venv/
+test_bert.npy
+train_bert.npy
+__pycache__/
