@@ -1,9 +1,9 @@
 from sklearn.feature_extraction.text import CountVectorizer
 from sklearn.feature_extraction.text import TfidfVectorizer
 from transformers import AutoTokenizer, AutoModel
-import torch
 import numpy as np
 import os
+import torch
 
 device = "cuda" if torch.cuda.is_available() else "cpu"
 
@@ -25,7 +25,7 @@ def tfidf(X_train, X_test):
 
     return X_train_tfidf, X_test_tfidf, vectorizer
 
-def bert(headlines, cache = "bert.npy"):
+def bert(headlines, cache):
     
     if os.path.exists(cache):
         print(f"Found {cache}.")
